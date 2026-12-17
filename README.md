@@ -1,6 +1,6 @@
 # J.A.R.V.I.S. — a fully local voice assistant
 
-First of all, if you don't know how to setup/run ollama, please refer to the Ollama guide, which is also in this repository
+First of all, if you don't know how to setup/run ollama, please refer to the Ollama guide, which is also in this repository, before following this README
 
 ENGR-126 · Vibe Coding with AI · VCU College of Engineering · Project 19
 
