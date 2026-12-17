@@ -1,0 +1,23 @@
+# Stage 1 - GUI + Gemma 4 through Ollama
+# (tkinter, threading, json and queue come with Python; nothing to install)
+ollama>=0.5.0
+
+# Stage 2 - microphone, wake word and speech recognition
+faster-whisper>=1.0.0
+sounddevice>=0.4.6
+numpy
+
+# Stage 3 - Jarvis speaks (offline Piper voices)
+piper-tts>=1.3.0
+
+# OPTIONAL - Japanese voice (adds the OpenJTalk pronunciation package).
+# Run separately:  pip install "piper-tts[ja]"
+
+# OPTIONAL - faster speech recognition on an NVIDIA GPU (about 1 GB download).
+# Not installed by "pip install -r requirements.txt". Run separately:
+#   pip install nvidia-cublas-cu12 "nvidia-cudnn-cu12==9.*"
+
+# Later stages will add packages here, one stage at a time:
+# Stage 5: opencv-python
+# Stage 6: pypdf, python-docx
+# Stage 7: pygame (music)
