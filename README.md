@@ -1,5 +1,7 @@
 # J.A.R.V.I.S. — a fully local voice assistant
 
+First of all, if you don't know how to setup/run ollama, please refer to the Ollama guide, which is also in this repository
+
 ENGR-126 · Vibe Coding with AI · VCU College of Engineering · Project 19
 
 JARVIS is a voice assistant that runs **entirely on your own laptop**. You say "Jarvis" (or type, or click TALK), and it listens, thinks, and answers out loud, in many languages. It can also open a short list of websites and programs that **you** approve. No cloud services, no accounts, and no audio ever saved to disk.
